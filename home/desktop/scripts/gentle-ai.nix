@@ -14,8 +14,8 @@
 { lib, stdenvNoCC, fetchurl }:
 
 let
-  version = "4.3.1";
-  hash = "sha256-BOxoXFa0LCnf9tsQ/H3CxzAhfcnJZzblOtKs8yJtr7c=";
+  version = "5.1.0";
+  hash = "sha256-o0uEWsTffzoSC1PX8/ing68xCANiMsk++AcIzdS+c/U=";
 in
 stdenvNoCC.mkDerivation {
   pname = "gentle-ai";
